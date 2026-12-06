@@ -9,18 +9,3 @@ android/app/src/main/assets/public/
 .DS_Store
 *.log
 .auto/log.jsonl
-# Publish hygiene & bloat exclusions
-.env
-.env.*
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-ios/App/Pods/
-__pycache__/
-.venv/
-coverage/
-*.apk
-*.aab
-*.ipa

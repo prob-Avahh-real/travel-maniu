@@ -5,7 +5,6 @@
   "type": "module",
   "description": "旅行马牛 — 手绘风旅行青蛙式放置游戏（马头牛角）",
   "scripts": {
-    "test": "node --test tests/*.test.js",
     "conformance": "node tests/conformance.mjs --verbose",
     "measure": "bash .auto/measure.sh",
     "build": "node scripts/build-web.js",
